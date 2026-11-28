@@ -19,11 +19,9 @@ DOMAIN,app.yfyuncang.com
 # 沃尔玛 App
 DOMAIN-KEYWORD,walmartmobile
 
-# Steam
-DOMAIN,steamserver.net
-
 # Wise
-DOMAIN-KEYWORD,wise
+DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,transferwise.com
 
 # 时间同步服务器
 DOMAIN,time.windows.com
@@ -45,3 +43,13 @@ DOMAIN-SUFFIX,uhdnow.online
 
 # Pomo 4K 影视索引
 DOMAIN-SUFFIX,pomo.mom
+
+# 云上贵州 iCloud（防美区节点回连超时）
+DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,icloud-content.com.cn
+DOMAIN-SUFFIX,icloud.cn
+DOMAIN-SUFFIX,icloud.net.cn
+DOMAIN-SUFFIX,apple-icloud.cn
+DOMAIN-SUFFIX,appleicloud.cn
+DOMAIN-SUFFIX,icloud-apple.cn
+DOMAIN-SUFFIX,icloudapple.cn
