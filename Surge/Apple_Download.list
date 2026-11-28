@@ -1,0 +1,22 @@
+# App Store 安装包与媒体内容下载 CDN
+DOMAIN,iosapps.itunes.apple.com
+DOMAIN,osxapps.itunes.apple.com
+DOMAIN,aod.itunes.apple.com
+DOMAIN,mvod.itunes.apple.com
+DOMAIN,streamingaudio.itunes.apple.com
+
+# iOS / macOS 系统更新与固件下载 CDN
+DOMAIN,updates.cdn-apple.com
+DOMAIN,updates-http.cdn-apple.com
+DOMAIN,mesu.apple.com
+DOMAIN,swcdn.apple.com
+DOMAIN,swdist.apple.com
+DOMAIN,swdownload.apple.com
+DOMAIN,appldnld.apple.com
+DOMAIN,oscdn.apple.com
+DOMAIN,osrecovery.apple.com
+DOMAIN-SUFFIX,appldnld.g.aaplimg.com
+DOMAIN-SUFFIX,swcdn.g.aaplimg.com
+
+# App Store 图标 / 截图 / 预览等静态大资源（置于 Apple_Intelligence.list 之后，不影响 apps.mzstatic.com 走美区）
+DOMAIN-SUFFIX,mzstatic.com
