@@ -2,8 +2,9 @@
 DOMAIN-SUFFIX,mcc310.pub.3gppnetwork.org
 
 # T-Mobile、Sprint 与短信服务
-DOMAIN-KEYWORD,tmobile
 DOMAIN-SUFFIX,t-mobile.com
+DOMAIN-SUFFIX,tmobile.com
+DOMAIN-SUFFIX,tmobile.net
 DOMAIN-SUFFIX,t-mo.co
 DOMAIN-SUFFIX,sprint.com
 DOMAIN-SUFFIX,tmomail.net
