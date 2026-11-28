@@ -9,4 +9,8 @@ DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,atmeta.com
 DOMAIN-SUFFIX,museai.com
 DOMAIN-SUFFIX,multimango.com
+
+# AI 应用（macOS）
+PROCESS-NAME,/Applications/ChatGPT.app/
+PROCESS-NAME,/Applications/Antigravity.app/
 PROCESS-NAME,/Applications/Muse.app/

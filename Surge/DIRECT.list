@@ -54,3 +54,7 @@ DOMAIN-SUFFIX,apple-icloud.cn
 DOMAIN-SUFFIX,appleicloud.cn
 DOMAIN-SUFFIX,icloud-apple.cn
 DOMAIN-SUFFIX,icloudapple.cn
+
+# Apple 推送（APNs 直连）
+DOMAIN-SUFFIX,push.apple.com
+AND,((DEST-PORT,5223),(IP-CIDR,17.0.0.0/8,no-resolve))

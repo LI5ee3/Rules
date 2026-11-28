@@ -30,3 +30,6 @@ DOMAIN-SUFFIX,mask.icloud.com
 
 # App Store 内容分发
 DOMAIN-SUFFIX,apps.mzstatic.com
+
+# Safari 安全浏览中继
+DOMAIN-SUFFIX,safebrowsing.apple
