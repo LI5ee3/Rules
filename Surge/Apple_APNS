@@ -1,12 +1,10 @@
 # Apple 推送（APNs）
 DOMAIN-SUFFIX,push.apple.com
 
-# Akamai DNS 调度与 Apple CDN
-DOMAIN-SUFFIX,akadns.net
+# Apple CDN
 DOMAIN-KEYWORD,apple.com.edgekey.net
 
-# Apple IPv4 地址（含 APNs 网段）
-IP-CIDR,17.0.0.0/8,no-resolve
+# APNs IPv4 网段
 IP-CIDR,17.249.0.0/16,no-resolve
 IP-CIDR,17.252.0.0/16,no-resolve
 IP-CIDR,17.57.144.0/22,no-resolve
