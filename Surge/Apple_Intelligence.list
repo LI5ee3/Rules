@@ -1,5 +1,6 @@
 # Siri 与听写
 DOMAIN,guzzoni.apple.com
+DOMAIN-SUFFIX,siri.apple.com
 
 # Apple 中继与 iCloud 专用代理
 DOMAIN,mask-api.fe.apple-dns.net
@@ -29,6 +30,3 @@ DOMAIN-SUFFIX,mask.icloud.com
 
 # App Store 内容分发
 DOMAIN-SUFFIX,apps.mzstatic.com
-
-# Siri 关键词
-DOMAIN-KEYWORD,siri

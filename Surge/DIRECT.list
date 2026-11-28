@@ -17,7 +17,8 @@ DOMAIN,mtr.mastercardservices.com
 DOMAIN,app.yfyuncang.com
 
 # 沃尔玛 App
-DOMAIN-KEYWORD,walmartmobile
+DOMAIN-SUFFIX,walmartmobile.cn
+DOMAIN-SUFFIX,walmartmobile.com.cn
 
 # Wise
 DOMAIN-SUFFIX,wise.com

@@ -1,5 +1,5 @@
-# Wi-Fi Calling 运营商网关（3GPP / ePDG）
-DOMAIN-SUFFIX,3gppnetwork.org
+# Wi-Fi Calling 运营商网关（美国 3GPP / ePDG）
+DOMAIN-SUFFIX,mcc310.pub.3gppnetwork.org
 
 # T-Mobile、Sprint 与短信服务
 DOMAIN-KEYWORD,tmobile
@@ -7,9 +7,6 @@ DOMAIN-SUFFIX,t-mobile.com
 DOMAIN-SUFFIX,t-mo.co
 DOMAIN-SUFFIX,sprint.com
 DOMAIN-SUFFIX,tmomail.net
-
-# Entrust 证书状态查询
-DOMAIN,ocsp.entrust.net
 
 # T-Mobile Wi-Fi Calling 网段
 IP-CIDR,208.54.0.0/16,no-resolve
@@ -23,7 +20,3 @@ IP-CIDR,172.56.0.0/12,no-resolve
 IP-CIDR,162.168.0.0/14,no-resolve
 IP-CIDR,162.188.0.0/15,no-resolve
 IP-ASN,21928,no-resolve
-
-# IPsec 端口
-DEST-PORT,500
-DEST-PORT,4500

@@ -4,9 +4,6 @@ DOMAIN-SUFFIX,asiaworld-expo.com
 # 八达通
 DOMAIN-SUFFIX,octopus.com.hk
 
-# Yandex 静态资源
-DOMAIN-SUFFIX,yastatic.net
-
 # Cityline 购票通
 DOMAIN-SUFFIX,cityline.com
 
@@ -22,7 +19,7 @@ DOMAIN-SUFFIX,three.com.hk
 # 公共交通费用补贴
 DOMAIN,subsidy-app.ptfss.hk
 
-# Gemalto / Thales（具体用途待确认）
+# Thales / Gemalto CBP（香港银行 / 支付安全凭证 / eSIM 后端）
 DOMAIN,xroh.cbp.gemalto.com
 
 # 自用域名
